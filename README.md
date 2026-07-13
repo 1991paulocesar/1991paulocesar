@@ -2,9 +2,9 @@
 
 # Paulo César Ferreira Matos Silva
 
-**Data Analytics & BI → Transitioning into QA / Data / Dev**
+**Dados & BI → Em transição para QA / Dados / Desenvolvimento**
 
-Power BI · SQL · Python · Java · AI Automation · Lean Six Sigma
+Power BI · SQL · Python · Java · Automação com IA · Lean Six Sigma
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulocesar1991/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/1991paulocesar)
@@ -15,33 +15,33 @@ Power BI · SQL · Python · Java · AI Automation · Lean Six Sigma
 
 ---
 
-### 🚀 About Me
+### 🚀 Sobre mim
 
-I'm in career transition from Business Intelligence into **QA, Data and Software Development**.
+Estou em transição de carreira, saindo de Business Intelligence para **QA, Dados e Desenvolvimento de Software**.
 
-My background started in Commercial and Customer Success roles, most recently as a Customer Success Analyst at **99 (DiDi Global)**, where I used Power BI, SQL and Excel to build dashboards and drive a **+15% increase in driver activation**. I also hold a **Lean Six Sigma** certification, which I now bring into QA as a mindset for process rigor, root-cause analysis and continuous improvement.
+Minha trajetória começou em áreas Comerciais e de Customer Success, mais recentemente como Analista de Customer Success na **99 (DiDi Global)**, onde usei Power BI, SQL e Excel para construir dashboards e ajudar a alcançar um **aumento de 15% na ativação de motoristas**. Também tenho certificação em **Lean Six Sigma**, que hoje aplico em QA como mentalidade de rigor de processo, análise de causa raiz e melhoria contínua.
 
-I'm currently studying **Systems Development Technician at SENAC**, building hands-on projects in Java, SQL, Python, automated testing and Generative AI.
-
----
-
-### 🎯 Career Focus
-
-- 🧪 **QA / Software Testing** — test planning, manual testing, BDD, Java fundamentals
-- 📊 **Data & BI** — SQL, Power BI, data modeling, dashboards
-- 💻 **Development** — Java, Python, JavaScript, REST APIs
+Atualmente curso **Técnico em Desenvolvimento de Sistemas no SENAC**, desenvolvendo projetos práticos em Java, SQL, Python, testes automatizados e Inteligência Artificial Generativa.
 
 ---
 
-### 🛠️ Tech Stack
+### 🎯 Foco de carreira
 
-**Data & BI**
+- 🧪 **QA / Testes de Software** — planejamento de testes, testes manuais, BDD, fundamentos de Java
+- 📊 **Dados & BI** — SQL, Power BI, modelagem de dados, dashboards
+- 💻 **Desenvolvimento** — Java, Python, JavaScript, APIs REST
+
+---
+
+### 🛠️ Stack de Tecnologias
+
+**Dados & BI**
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
 
-**Development**
+**Desenvolvimento**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -49,18 +49,18 @@ I'm currently studying **Systems Development Technician at SENAC**, building han
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-**QA & Testing**
+**QA & Testes**
 
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white)
 ![BDD](https://img.shields.io/badge/BDD-Cucumber-23D96C?style=flat&logo=cucumber&logoColor=white)
 
-**AI & Automation**
+**IA & Automação**
 
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![PyAutoGUI](https://img.shields.io/badge/Automation-PyAutoGUI-6E4AFF?style=flat)
+![PyAutoGUI](https://img.shields.io/badge/Automação-PyAutoGUI-6E4AFF?style=flat)
 
-**Tools**
+**Ferramentas**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
@@ -69,72 +69,70 @@ I'm currently studying **Systems Development Technician at SENAC**, building han
 
 ---
 
-### 🎓 Education
+### 🎓 Formação Acadêmica
 
-- **Systems Development Technician** — SENAC São Paulo *(in progress, since 2025)*
-- **Technology Degree in Commercial Management** — Centro Universitário Ítalo Brasileiro *(2022–2025)*
-- **Technical Degree in Business Administration** — ETEC-SP *(2014–2015)*
+- **Técnico em Desenvolvimento de Sistemas** — SENAC São Paulo *(em andamento, desde 2025)*
+- **Tecnólogo em Gestão Comercial** — Centro Universitário Ítalo Brasileiro *(2022–2025)*
+- **Técnico em Administração** — ETEC-SP *(2014–2015)*
 
 ---
 
-### 📚 Certifications
+### 📚 Certificações
 
 - Lean Six Sigma Yellow Belt
 - Lean Six Sigma White Belt
 - IA para Todos — StartSe / Movimento IA Brasil (2026)
-- Bradesco GenAI & Dados Bootcamp — DIO (2026)
+- Bootcamp Bradesco: GenAI e Dados — DIO (2026)
 - Santander Imersão Digital 2026 — Alura
-- Back-end Java & QA Bootcamp — Almaviva / DIO
+- Bootcamp Back-end Java & QA — Almaviva / DIO
 
 ---
 
-### 🌱 Currently Learning
+### 🌱 Estudando atualmente
 
-`Java` · `QA / Software Testing` · `SQL & Database Modeling` · `REST APIs` · `Generative AI`
+`Java` · `QA / Testes de Software` · `SQL e Modelagem de Dados` · `APIs REST` · `IA Generativa`
 
 ---
 
-### 📌 Featured Projects
+### 📌 Projetos em Destaque
 
-**💰 PCFinance — AI Financial Assistant**
-Personal finance agent built with Python and Streamlit, using RAG and prompt engineering to answer questions about the user's own finances.
+**💰 PCFinance — Assistente Financeiro com IA**
+Agente de finanças pessoais construído com Python e Streamlit, usando RAG e engenharia de prompt para responder perguntas sobre as finanças do próprio usuário.
 🔗 `github.com/1991paulocesar/pcfinance-ai-agent`
 
-![PCFinance AI Agent](assets/pcfinance-ai.png)
+![PCFinance IA](assets/pcfinance-ai.png)
 
-**🖥️ PCFinance — Java Desktop System**
-Personal finance management system built in Java and MySQL as SENAC's Integrative Project (Projeto Integrador).
+**🖥️ PCFinance — Sistema Desktop em Java**
+Sistema de gestão financeira pessoal desenvolvido em Java e MySQL como Projeto Integrador do SENAC.
 🔗 `github.com/1991paulocesar/pcfinance-java`
 
-![PCFinance Java Desktop](assets/pcfinance-java.png)
-
-**🎙️ Voice Banking Assistant**
-Voice-based virtual banking assistant using Whisper (speech-to-text), Gemini and gTTS (text-to-speech).
+**🎙️ Assistente Bancário por Voz**
+Assistente bancário virtual por voz usando Whisper (transcrição de áudio), Gemini e gTTS (conversão de texto em voz).
 🔗 `gitlab.com/1991paulocesar/assistente-bancario-por-voz`
 
-![Voice Banking Assistant](assets/voice-assistant.png)
+![Assistente Bancário por Voz](assets/voice-assistant.png)
 
-**📊 Commercial Dashboard (Power BI)**
-End-to-end BI project: relational star-schema modeling in MySQL, ETL with Power Query and an interactive Power BI dashboard.
+**📊 Dashboard Comercial (Power BI)**
+Projeto de BI completo: modelagem relacional em esquema estrela no MySQL, ETL com Power Query e dashboard interativo em Power BI.
 🔗 `github.com/1991paulocesar/projeto-de-power-bi`
 
-![Power BI Dashboard](assets/powerbi-dashboard.png)
+![Dashboard Power BI](assets/powerbi-dashboard.png)
 
-**🤖 Product Registration Automation**
-Desktop form automation script using PyAutoGUI to speed up repetitive product registration tasks.
+**🤖 Automação de Cadastro de Produtos**
+Script de automação de formulário desktop usando PyAutoGUI para agilizar tarefas repetitivas de cadastro de produtos.
 🔗 `github.com/1991paulocesar/automacao-cadastro-produtos`
 
-![Product Registration Automation](assets/automacao-cadastro.png)
+![Automação de Cadastro](assets/automacao-cadastro.png)
 
-**📈 Product Manager (Web System)**
-Product management web app built with HTML, CSS and JavaScript, deployed on GitLab Pages.
+**📈 Product Manager (Sistema Web)**
+Aplicação web de gestão de produtos construída com HTML, CSS e JavaScript, publicada no GitLab Pages.
 🔗 `gitlab.com/1991paulocesar/product-manager`
 
 ![Product Manager](assets/product-manager.png)
 
 ---
 
-### 📈 GitHub Stats
+### 📈 Estatísticas do GitHub
 
 <div align="center">
 
@@ -147,6 +145,6 @@ Product management web app built with HTML, CSS and JavaScript, deployed on GitL
 
 <div align="center">
 
-**Thanks for visiting my profile 🚀**
+**Obrigado pela visita ao meu perfil 🚀**
 
 </div>
